@@ -1,0 +1,42 @@
+# Acknowledgments
+
+**Yinxin (印信)** — named for the official seal of Chinese tradition: the mark of trust that makes a document authentic. This revival exists because of the upstream community. mkcert was created by Filippo Valsorda and shaped by hundreds of contributors. When the upstream project went quiet, its community kept submitting fixes and features — every open pull request and issue at the time of the fork is honored here by name.
+
+## Pull request authors (60)
+
+Everyone with an open pull request at fork time (60 authors):
+
+[@ApolloTang](https://github.com/ApolloTang), [@HoriaCool](https://github.com/HoriaCool), [@Ian2020](https://github.com/Ian2020), [@Kingeditor134](https://github.com/Kingeditor134), [@MiRacLe-RPZ](https://github.com/MiRacLe-RPZ), [@NullVoxPopuli](https://github.com/NullVoxPopuli)
+[@Tanimodori](https://github.com/Tanimodori), [@Trojan295](https://github.com/Trojan295), [@WhyNotHugo](https://github.com/WhyNotHugo), [@a-bouts](https://github.com/a-bouts), [@aashi-ihsaa](https://github.com/aashi-ihsaa), [@adamdecaf](https://github.com/adamdecaf)
+[@alibhaisojib-stack](https://github.com/alibhaisojib-stack), [@ar-cyber](https://github.com/ar-cyber), [@benmccann](https://github.com/benmccann), [@botovq](https://github.com/botovq), [@bryanhonof](https://github.com/bryanhonof), [@carlotafuro](https://github.com/carlotafuro)
+[@ccaffy](https://github.com/ccaffy), [@chncaption](https://github.com/chncaption), [@chwnjianhui](https://github.com/chwnjianhui), [@creekorful](https://github.com/creekorful), [@ctrl-alter-ego](https://github.com/ctrl-alter-ego), [@cyphercodes](https://github.com/cyphercodes)
+[@davebarkerxyz](https://github.com/davebarkerxyz), [@deining](https://github.com/deining), [@duesee](https://github.com/duesee), [@elexx](https://github.com/elexx), [@g0t4](https://github.com/g0t4), [@i8degrees](https://github.com/i8degrees)
+[@invisiblethreat](https://github.com/invisiblethreat), [@ivanbakel](https://github.com/ivanbakel), [@joee](https://github.com/joee), [@kixelated](https://github.com/kixelated), [@meeuw](https://github.com/meeuw), [@mengzhuo](https://github.com/mengzhuo)
+[@mozkeeler](https://github.com/mozkeeler), [@netanmangal](https://github.com/netanmangal), [@nikosch86](https://github.com/nikosch86), [@nirs](https://github.com/nirs), [@oOtroyOo](https://github.com/oOtroyOo), [@olivierboudet](https://github.com/olivierboudet)
+[@prajwal-raj](https://github.com/prajwal-raj), [@program-spiritual](https://github.com/program-spiritual), [@reneleonhardt](https://github.com/reneleonhardt), [@rfay](https://github.com/rfay), [@rinu](https://github.com/rinu), [@rski](https://github.com/rski)
+[@rurban](https://github.com/rurban), [@stof](https://github.com/stof), [@suguds](https://github.com/suguds), [@sutasu](https://github.com/sutasu), [@t3dium](https://github.com/t3dium), [@travisgroth](https://github.com/travisgroth)
+[@twitchyliquid64](https://github.com/twitchyliquid64), [@vikanezrimaya](https://github.com/vikanezrimaya), [@xzxiaoshan](https://github.com/xzxiaoshan), [@yagikota](https://github.com/yagikota), [@zachary-walters](https://github.com/zachary-walters), [@zoumingzhe](https://github.com/zoumingzhe)
+
+## Issue authors (114)
+
+Everyone with an open issue at fork time (114 authors):
+
+[@Amel1010](https://github.com/Amel1010), [@AndreiCherniaev](https://github.com/AndreiCherniaev), [@Antonytm](https://github.com/Antonytm), [@Broly789](https://github.com/Broly789), [@DanielSiepmann](https://github.com/DanielSiepmann), [@GeoTimber](https://github.com/GeoTimber)
+[@IntelligenceInside](https://github.com/IntelligenceInside), [@Lilja](https://github.com/Lilja), [@Lvceo](https://github.com/Lvceo), [@NatashaValenci](https://github.com/NatashaValenci), [@Nefcanto](https://github.com/Nefcanto), [@NoTuxNoBux](https://github.com/NoTuxNoBux)
+[@Nv7-GitHub](https://github.com/Nv7-GitHub), [@Ostefanini](https://github.com/Ostefanini), [@PaulVe2024](https://github.com/PaulVe2024), [@Reconcyl](https://github.com/Reconcyl), [@TheEliteOneShot](https://github.com/TheEliteOneShot), [@Tomygunprta](https://github.com/Tomygunprta)
+[@Tonzitos](https://github.com/Tonzitos), [@aashi-ihsaa](https://github.com/aashi-ihsaa), [@abdallahalsalmi](https://github.com/abdallahalsalmi), [@agnijalam](https://github.com/agnijalam), [@aindriu80](https://github.com/aindriu80), [@andrew-wx](https://github.com/andrew-wx)
+[@andykais](https://github.com/andykais), [@bennypi](https://github.com/bennypi), [@beune](https://github.com/beune), [@bgever](https://github.com/bgever), [@binarykitchen](https://github.com/binarykitchen), [@bombabengaboherbertdominique-cyber](https://github.com/bombabengaboherbertdominique-cyber)
+[@bryanpedini](https://github.com/bryanpedini), [@carfeii](https://github.com/carfeii), [@chrcan](https://github.com/chrcan), [@chrisira](https://github.com/chrisira), [@chrisnoden](https://github.com/chrisnoden), [@cow11023](https://github.com/cow11023)
+[@crawshaw](https://github.com/crawshaw), [@creekorful](https://github.com/creekorful), [@cretz](https://github.com/cretz), [@davidsiagian](https://github.com/davidsiagian), [@dcaillibaud](https://github.com/dcaillibaud), [@devsumanmdn](https://github.com/devsumanmdn)
+[@donbarbos](https://github.com/donbarbos), [@dsebastien](https://github.com/dsebastien), [@efa2d19](https://github.com/efa2d19), [@fitsum](https://github.com/fitsum), [@franz-josef-kaiser](https://github.com/franz-josef-kaiser), [@fsackur](https://github.com/fsackur)
+[@gagaXD](https://github.com/gagaXD), [@ghost](https://github.com/ghost), [@harvey56](https://github.com/harvey56), [@holden321](https://github.com/holden321), [@imprintnext-rajat](https://github.com/imprintnext-rajat), [@indrif](https://github.com/indrif)
+[@j-mew-s](https://github.com/j-mew-s), [@james2doyle](https://github.com/james2doyle), [@jgerken](https://github.com/jgerken), [@jon9090](https://github.com/jon9090), [@jsponz](https://github.com/jsponz), [@kanlukasz](https://github.com/kanlukasz)
+[@kenrmayfield](https://github.com/kenrmayfield), [@kkunjas](https://github.com/kkunjas), [@krtschmr](https://github.com/krtschmr), [@kruscho](https://github.com/kruscho), [@lakshmajee](https://github.com/lakshmajee), [@lasyka](https://github.com/lasyka)
+[@lemonnuggets](https://github.com/lemonnuggets), [@lgarron](https://github.com/lgarron), [@lnhrdt](https://github.com/lnhrdt), [@lollita](https://github.com/lollita), [@luigi-amorfini](https://github.com/luigi-amorfini), [@mattKaczorowski](https://github.com/mattKaczorowski)
+[@mbolis](https://github.com/mbolis), [@mfoster86](https://github.com/mfoster86), [@mgeorge](https://github.com/mgeorge), [@mirker21](https://github.com/mirker21), [@moinologics](https://github.com/moinologics), [@mozkeeler](https://github.com/mozkeeler)
+[@munntjlx](https://github.com/munntjlx), [@natiki](https://github.com/natiki), [@negbie](https://github.com/negbie), [@netanmangal](https://github.com/netanmangal), [@oOtroyOo](https://github.com/oOtroyOo), [@owenBeresford](https://github.com/owenBeresford)
+[@penetratorGithub](https://github.com/penetratorGithub), [@phatikbiswas1234-eng](https://github.com/phatikbiswas1234-eng), [@philnagel](https://github.com/philnagel), [@potatoqualitee](https://github.com/potatoqualitee), [@rajiv](https://github.com/rajiv), [@rfay](https://github.com/rfay)
+[@rightsaidfred99](https://github.com/rightsaidfred99), [@rtest12](https://github.com/rtest12), [@rudolfschmidt](https://github.com/rudolfschmidt), [@ruslan-gennadievich](https://github.com/ruslan-gennadievich), [@s1lver](https://github.com/s1lver), [@sarnold](https://github.com/sarnold)
+[@scheung38](https://github.com/scheung38), [@sedalu](https://github.com/sedalu), [@seregaizsbera](https://github.com/seregaizsbera), [@skillshrine](https://github.com/skillshrine), [@therobyouknow](https://github.com/therobyouknow), [@travisgroth](https://github.com/travisgroth)
+[@venteto](https://github.com/venteto), [@verygoodlee](https://github.com/verygoodlee), [@vikanezrimaya](https://github.com/vikanezrimaya), [@wangwenqiangGitHub](https://github.com/wangwenqiangGitHub), [@webmobiles](https://github.com/webmobiles), [@whorvath2](https://github.com/whorvath2)
+[@wickpwn](https://github.com/wickpwn), [@wildone](https://github.com/wildone), [@yvh](https://github.com/yvh), [@zedd9165](https://github.com/zedd9165), [@zimbatm](https://github.com/zimbatm), [@zztalker](https://github.com/zztalker)
