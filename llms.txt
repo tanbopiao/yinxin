@@ -1,0 +1,31 @@
+# Yinxin (印信) — mkcert (community revival)
+
+> 印信 Yinxin — community revival of mkcert, the zero-configuration tool for locally-trusted development certificates
+
+## About
+
+- Upstream project: https://github.com/FiloSottile/mkcert
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: BSD-3-Clause (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docs/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- AUTHORS
+- LICENSE
+- NOTICE
+- README.md
+- cert.go
+- go.mod
+- go.sum
+- llms.txt
