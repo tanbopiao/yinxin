@@ -69,3 +69,16 @@ mkcert was created by [Filippo Valsorda](https://github.com/FiloSottile) and sha
 ## License
 
 This project is released under the [BSD 3-Clause License](LICENSE) (Copyright (c) 2018 The mkcert Authors). Upstream copyright and license are preserved in full.
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
